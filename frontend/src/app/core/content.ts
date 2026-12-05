@@ -80,7 +80,7 @@ export const PROCESS: ProcessStep[] = [
     duration: '20 perc',
   },
   {
-    title: 'Csomózás és tresszelés',
+    title: 'Montúra',
     text: 'Először a méreteid alapján megvarrom a montúrát, ami a paróka alapja. Ezután az igényekhez passzoló technikával bedolgozom a hajat.',
     duration: '2–6 hét',
   },

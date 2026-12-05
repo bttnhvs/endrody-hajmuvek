@@ -80,8 +80,8 @@ export const SITE = {
     heading: 'Parókák és kiegészítők az Etsy-n',
     text: 'Történelmi vagy fantasy jelmezhez keresel valami különlegeset? Az Etsy-boltomban mindkét stílusban találsz kézzel készített parókákat és kiegészítőket.',
     categories: [
-      { title: 'Történelmi', text: 'Korhű frizurák a rokokótól a viktoriánus korig.' },
-      { title: 'Fantasy', text: 'Parókák és kiegészítők fantasy és mesebeli jelmezekhez.' },
+      { title: 'Történelmi', text: 'Korhű parókák és kiegészítők több korszakból.' },
+      { title: 'Fantasy', text: 'Parókák és kiegészítők fantasy és kreatív jelmezekhez.' },
     ],
   },
 

@@ -68,8 +68,8 @@ export const SITE_EN: SiteText = {
     heading: 'Wigs and accessories on Etsy',
     text: 'Looking for something special for a historical or fantasy costume? My Etsy shop offers handmade wigs and accessories in both styles.',
     categories: [
-      { title: 'Historical', text: 'Period hairstyles from the Rococo to the Victorian era.' },
-      { title: 'Fantasy', text: 'Wigs and accessories for fantasy and fairy-tale costumes.' },
+      { title: 'Historical', text: 'Period wigs and accessories from many eras.' },
+      { title: 'Fantasy', text: 'Wigs and accessories for fantasy and creative costumes.' },
     ],
   },
   credits: [

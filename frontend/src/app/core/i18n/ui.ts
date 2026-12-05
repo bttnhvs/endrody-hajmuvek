@@ -13,7 +13,7 @@ const hu = {
     skip: 'Ugrás a tartalomra',
     etsy: 'Etsy-bolt',
     privacy: 'Adatkezelési tájékoztató',
-    notice: 'Az oldal fejlesztés alatt áll, az űrlapok még nem működnek.',
+    notice: 'Az oldal fejlesztés alatt áll.',
   },
   nav: {
     theatre: 'Színháznak',
@@ -148,7 +148,7 @@ const en: UiText = {
     skip: 'Skip to content',
     etsy: 'Etsy shop',
     privacy: 'Privacy notice',
-    notice: 'This website is under construction. The forms are not working yet.',
+    notice: 'This website is under construction.',
   },
   nav: {
     theatre: 'For theatre',

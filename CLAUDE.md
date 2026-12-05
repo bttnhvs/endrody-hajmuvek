@@ -64,7 +64,7 @@ Részletes magyarázat: `frontend/TANULAS.md`, kitelepítés: `KITELEPITES.md`.
 - Domain: **endrodywigs.com**, e-mail: **hello@endrodywigs.com** – 2026-11-22-én még nem élt.
 - Márkanév nyelvenként: magyarul **Endrődy Hajművek**, angolul **Endrődy Wigs**.
 - 2026-11-28: **Netlify Formsra váltás**, a backend, az admin, a Render/Neon/Resend/Formspree törölve.
-  A Netlifyban kézzel be kell kapcsolni a form-észlelést és az e-mail-értesítést (lásd KITELEPITES.md).
+  2026-11-28: a Netlifyban a form-észlelés be van kapcsolva, mindkét űrlap élesben működik.
 - 2026-11-28: **fejlesztés alatti mód** bekapcsolva (`SITE.underConstruction: true`): felső sáv +
   `noindex`. Élesítéskor `false`. A hero a `--notice-h` CSS-változóval vonja le a sáv magasságát.
 - Helykitöltők (TODO): telefonszám, Etsy-link, az adatkezelési tájékoztató [szögletes zárójeles] részei

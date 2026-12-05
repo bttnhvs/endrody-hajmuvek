@@ -54,7 +54,7 @@ const SEGMENT_TEXT: Record<Segment, SegmentText> = {
 const PROCESS_TEXT: ProcessStep[] = [
   { title: 'Conversation', text: 'You tell me what the wig is for and what you would like. We look at hair type, colour and length.', duration: '30–45 min' },
   { title: 'Measuring', text: 'We take the shape of your head so the base fits precisely and does not slip.', duration: '20 min' },
-  { title: 'Knotting and wefting', text: 'First I sew the foundation, the base of the wig, to your measurements. Then I work in the hair using the technique that suits your needs.', duration: '2–6 weeks' },
+  { title: 'Foundation', text: 'First I sew the foundation, the base of the wig, to your measurements. Then I work in the hair using the technique that suits your needs.', duration: '2–6 weeks' },
   { title: 'Fitting and adjusting', text: 'You try it on, and once the size is right, all that is left is cutting it into shape and styling it.', duration: '1 session' },
   { title: 'Handover and care', text: 'I show you how to wash and store it. Regular refreshes are available if you need them.', duration: 'ongoing' },
 ];
