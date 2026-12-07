@@ -10,7 +10,7 @@ import { Faq, GalleryItem, ProcessStep, SegmentInfo, WorkCategory } from './mode
 export const SEGMENTS: SegmentInfo[] = [
   {
     id: 'szinhaz',
-    photoId: 'loknik',
+    photoId: 'levendula',
     categories: ['karakter', 'arcszor'],
     path: '/szinhaz',
     inquiryType: 'szinhaz',
@@ -109,25 +109,26 @@ export const CATEGORY_LABELS: Record<WorkCategory, string> = {
   és egy új sor ide.
 */
 export const GALLERY: GalleryItem[] = [
-  { id: 'rokoko', title: 'Rokokó parókapár', category: 'karakter', caption: 'Púderszőke és ősz, apró csigákba csavarva', image: 'images/munkak/rokoko-parokapar.jpg', width: 1100, height: 825, alt: 'Két rokokó paróka fejformán: egy szőke és egy ősz, sűrű göndör fürtökkel' },
+  { id: 'rokoko', title: 'Rokokó parókapár', category: 'karakter', caption: 'Púderszőke és ősz, apró csigákba csavarva', image: 'images/munkak/rokoko-parokapar.jpg', width: 825, height: 1100, alt: 'Két rokokó paróka fejformán: egy szőke és egy ősz, sűrű göndör fürtökkel' },
+  { id: 'levendula', title: 'Levendula hullámok rózsákkal', category: 'karakter', caption: 'Rokokó frizura vízhullámokkal és rózsákkal', image: 'images/munkak/levendula-hullamok-rozsak.jpg', width: 825, height: 1100, alt: 'Levendulaszínű, hullámos rokokó paróka rózsaszín rózsákkal vászon fejformán' },
   { id: 'platina', title: 'Platinaszőke hullámok', category: 'karakter', caption: 'Ötvenes évekbeli felépítés, csipkés hajvonallal', image: 'images/munkak/platinaszoke-hullamok.jpg', width: 825, height: 1100, alt: 'Platinaszőke, hullámos vintage frizura oldalról, fejformán' },
-  { id: 'vizhullam', title: 'Fekete vízhullám', category: 'karakter', caption: 'Húszas évekbeli finger wave frizura', image: 'images/munkak/fekete-vizhullam.jpg', width: 825, height: 1100, alt: 'Rövid fekete paróka vízhullámokkal a munkaasztalon' },
-  { id: 'rozsaszin', title: 'Rózsaszín hullám', category: 'karakter', caption: 'Pasztell színátmenet, nagy hullámmal', image: 'images/munkak/rozsaszin-hullam.jpg', width: 658, height: 1100, alt: 'Halvány rózsaszín paróka egy nagy oldalsó hullámmal' },
-  { id: 'osz', title: 'Ősz karakterparóka', category: 'karakter', caption: 'Idősítő paróka színpadra', image: 'images/munkak/osz-karakterparoka.jpg', width: 825, height: 1100, alt: 'Ősz, hosszú karakterparóka készülés közben a fejformán' },
-  { id: 'loknik', title: 'Platinaszőke loknik', category: 'karakter', caption: 'Telt, vállig érő fürtök', image: 'images/munkak/platinaszoke-loknik.jpg', width: 916, height: 1100, alt: 'Platinaszőke, loknis paróka szemből' },
+  { id: 'vizhullam', title: 'Fekete vízhullám', category: 'karakter', caption: 'Húszas évekbeli finger wave frizura', image: 'images/munkak/fekete-vizhullam.jpg', width: 733, height: 1100, alt: 'Rövid fekete paróka vízhullámokkal vászon fejformán' },
+  { id: 'rozsaszin', title: 'Rózsaszín hullám', category: 'karakter', caption: 'Pasztell színátmenet, nagy hullámmal', image: 'images/munkak/rozsaszin-hullam.jpg', width: 733, height: 1100, alt: 'Halvány rózsaszín paróka egy nagy oldalsó hullámmal' },
+  { id: 'osz', title: 'Ősz karakterparóka', category: 'karakter', caption: 'Idősítő paróka színpadra', image: 'images/munkak/osz-karakterparoka.jpg', width: 733, height: 1100, alt: 'Ősz, fürtös rokokó paróka fekete masnival vászon fejformán' },
+  { id: 'loknik', title: 'Platinaszőke loknik', category: 'karakter', caption: 'Telt, vállig érő fürtök', image: 'images/munkak/platinaszoke-loknik.jpg', width: 733, height: 1100, alt: 'Platinaszőke, loknis paróka szemből' },
   { id: 'szakall', title: 'Telt szakáll', category: 'arcszor', caption: 'Kézzel csomózott, ősz szálakkal keverve', image: 'images/munkak/teli-szakall.jpg', width: 825, height: 1100, alt: 'Sűrű, őszülő szakáll a formán' },
   { id: 'hosszu-szakall', title: 'Hosszú szakáll', category: 'arcszor', caption: 'Karakterszerephez', image: 'images/munkak/hosszu-szakall.jpg', width: 717, height: 1100, alt: 'Hosszú, sötét szakáll fejformán' },
   { id: 'bajusz', title: 'Bajusz', category: 'arcszor', caption: 'Csipkealapra csomózva', image: 'images/munkak/bajusz.jpg', width: 1100, height: 825, alt: 'Sötétbarna kunkorodó bajusz csipkealapon' },
-  { id: 'barna', title: 'Barna, csipkés hajvonallal', category: 'termeszetes', caption: 'Kézzel csomózott választék', image: 'images/munkak/barna-csipkes-hajvonal.jpg', width: 825, height: 1100, alt: 'Barna, egyenes paróka a fejformán, a hajvonal kijelölésével' },
-  { id: 'valasztek', title: 'Természetes választék', category: 'termeszetes', caption: 'A fejbőrt utánzó alap', image: 'images/munkak/barna-valasztek.jpg', width: 816, height: 1100, alt: 'Barna paróka közelről, látható természetes választékkal' },
+  { id: 'barna', title: 'Barna, csipkés hajvonallal', category: 'termeszetes', caption: 'Kézzel csomózott választék', image: 'images/munkak/barna-csipkes-hajvonal.jpg', width: 733, height: 1100, alt: 'Barna, egyenes paróka csipkés hajvonallal vászon fejformán' },
+  { id: 'valasztek', title: 'Természetes választék', category: 'termeszetes', caption: 'A fejbőrt utánzó alap', image: 'images/munkak/barna-valasztek.jpg', width: 827, height: 1100, alt: 'Barna paróka közelről, látható természetes választékkal' },
   { id: 'fekete', title: 'Hosszú fekete', category: 'termeszetes', caption: 'Egyenes, derékig érő', image: 'images/munkak/hosszu-fekete.jpg', width: 726, height: 1100, alt: 'Hosszú, egyenes fekete paróka hátulról' },
   { id: 'oldalvalasztek', title: 'Fekete, oldalválasztékkal', category: 'termeszetes', caption: 'Csipkés homlokvonal', image: 'images/munkak/fekete-oldalvalasztek.jpg', width: 825, height: 1100, alt: 'Fekete paróka oldalválasztékkal fejformán' },
-  { id: 'szoke', title: 'Platinaszőke egyenes', category: 'termeszetes', caption: 'Vállon túl érő, csipkés eleje', image: 'images/munkak/platinaszoke-egyenes.jpg', width: 825, height: 1100, alt: 'Világosszőke, egyenes paróka szemből' },
+  { id: 'szoke', title: 'Platinaszőke egyenes', category: 'termeszetes', caption: 'Vállon túl érő, csipkés eleje', image: 'images/munkak/platinaszoke-egyenes.jpg', width: 825, height: 1100, alt: 'Világosszőke, egyenes paróka oldalra fésülve, vászon fejformán' },
   { id: 'gondor', title: 'Göndör barna', category: 'termeszetes', caption: 'Természetes göndör textúra', image: 'images/munkak/gondor-barna.jpg', width: 825, height: 1100, alt: 'Hosszú, göndör barna paróka a szabadban' },
   { id: 'hajvonal', title: 'Csomózott hajvonal', category: 'muhely', caption: 'Szálanként csomózva a csipkébe', image: 'images/munkak/fekete-csomozott-hajvonal.jpg', width: 825, height: 1100, alt: 'Kézzel csomózott fekete hajvonal közelről a fejformán' },
   { id: 'tresszeles', title: 'Tresszelés', category: 'muhely', caption: 'A haj tincsekbe fűzése a kereten', image: 'images/munkak/tresszeles.jpg', width: 1100, height: 825, alt: 'Hajszálak fűzése szálra a tresszelő kereten' },
   { id: 'tresszek', title: 'Kész tresszek', category: 'muhely', caption: 'Ezekből épül fel a paróka', image: 'images/munkak/tresszek.jpg', width: 825, height: 1100, alt: 'Feltekert, kész haj-tresszek' },
-  { id: 'felepites', title: 'Felépítés közben', category: 'muhely', caption: 'A hullámok rögzítése a fejformán', image: 'images/munkak/platinaszoke-felepites.jpg', width: 910, height: 1100, alt: 'Platinaszőke paróka formázás közben, a hajvonal mentén tűzött szalaggal' },
+  { id: 'felepites', title: 'Felépítés közben', category: 'muhely', caption: 'A hullámok rögzítése a fejformán', image: 'images/munkak/platinaszoke-felepites.jpg', width: 825, height: 1100, alt: 'Platinaszőke paróka formázás közben, a hajvonal mentén tűzött szalaggal' },
 ];
 
 export const FAQS: Faq[] = [

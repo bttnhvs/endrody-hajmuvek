@@ -7,7 +7,6 @@ import { Lang } from './paths';
 */
 const hu = {
   common: {
-    home: 'Főoldal',
     backHome: 'Vissza a főoldalra',
     cta: 'Konzultációt kérek',
     skip: 'Ugrás a tartalomra',
@@ -142,7 +141,6 @@ export type UiText = typeof hu;
 
 const en: UiText = {
   common: {
-    home: 'Home',
     backHome: 'Back to the home page',
     cta: 'Book a consultation',
     skip: 'Skip to content',

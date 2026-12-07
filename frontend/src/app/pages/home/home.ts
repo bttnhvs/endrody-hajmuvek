@@ -11,7 +11,7 @@ import { SITE } from '../../core/site.config';
 import { LanguageService } from '../../core/i18n/language.service';
 
 /** A főoldalon kiemelt munkák – azonosító alapján válogatva, ebben a sorrendben. */
-const FEATURED_IDS = ['vizhullam', 'szakall', 'rozsaszin', 'barna', 'loknik', 'gondor'];
+const FEATURED_IDS = ['vizhullam', 'szakall', 'rozsaszin', 'barna', 'loknik', 'osz'];
 
 @Component({
   selector: 'app-home',
