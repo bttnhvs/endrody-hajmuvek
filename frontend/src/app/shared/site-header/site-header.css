@@ -12,7 +12,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
-  min-height: 4.75rem;
+  min-height: var(--header-h);
 }
 
 .brand {
@@ -162,6 +162,33 @@
 @media (max-width: 860px) {
   .lang {
     align-self: center;
+    font-size: var(--step-0);
+  }
+}
+
+/*
+  Asztali nézetben nagyobb fejléc: nagyobb logó, név és menüpontok.
+  A magasságot a --header-h változó adja (styles.css), a főoldali hero is ebből számol.
+*/
+@media (min-width: 901px) {
+  .brand__logo {
+    height: 4rem;
+  }
+
+  .brand__name {
+    font-size: 1.8rem;
+  }
+
+  .brand__sub {
+    font-size: var(--step-0);
+  }
+
+  .nav ul a {
+    font-size: 1.15rem;
+  }
+
+  .nav__cta,
+  .lang {
     font-size: var(--step-0);
   }
 }

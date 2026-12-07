@@ -67,7 +67,8 @@
 /* A négyzetes keret foglalja a helyet; a fill módú kép ezt tölti ki. */
 .inset__photo {
   position: relative;
-  aspect-ratio: 1;
+  /* A keret a fotó arányát követi (álló, 3:4), így a kép nem vágódik le. */
+  aspect-ratio: 3 / 4;
   border-radius: 3px;
   overflow: hidden;
 }
@@ -311,7 +312,7 @@ a.credit__where:hover {
   Asztali nézetben a hős a képernyő MAGASSÁGÁHOZ igazodik, hogy a gombok görgetés
   nélkül látszódjanak. Az `svh` a látható magasság 1%-a. A min() és clamp() miatt
   magas képernyőn a megszokott méret marad, alacsony laptopon minden arányosan kisebb.
-  A 4.75rem a fejléc magassága.
+  A --header-h a fejléc magassága (styles.css).
 */
 @media (min-width: 901px) {
   .hero {
@@ -319,7 +320,7 @@ a.credit__where:hover {
     padding-block: var(--hero-pad);
     /* A fejléc alatti teljes képernyőt kitölti, így a következő szekció nem lóg bele.
        Az 1px a fejléc alsó vonala. Ha a tartalom magasabb, a min-height engedi nőni. */
-    min-height: calc(100svh - 4.75rem - 1px - var(--notice-h, 0px));
+    min-height: calc(100svh - var(--header-h) - 1px - var(--notice-h, 0px));
   }
 
   .hero h1 {
@@ -341,7 +342,7 @@ a.credit__where:hover {
 
   /* A kép 4:5 arányú, ezért a szélessége a rendelkezésre álló magasság 80%-a lehet. */
   .hero__art {
-    width: min(100%, 26.25rem, (100svh - 4.75rem - var(--notice-h, 0px) - 2 * var(--hero-pad)) * 0.8);
+    width: min(100%, 26.25rem, (100svh - var(--header-h) - var(--notice-h, 0px) - 2 * var(--hero-pad)) * 0.8);
   }
 }
 
